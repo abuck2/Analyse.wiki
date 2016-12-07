@@ -5,9 +5,11 @@ On pourrait meme serieusement remplacer l echantillonage par un clustering avec 
 ----
 
 * Normalement le clustering se fait via la matrice de l'ACP (enfin en tous cas c'est une des méthodes, et on l'a vue en tp 😆 )
+
 Alexis :  On pourrait aussi juste utiliser hclust avant l ACP, mais c est vrai que je pense aussi après refexion que ce sera plus drôle de faire des groupes a posteriori
 
 * Pour l'échantillonage, je vais checker ce qu'on peut faire! 
+
 Alexis : Inutile, l'echantillonage est nickel si on ne fait pas de clustering a priori...
 
 * Sinon pour l'écriture du projet je pense qu'on peut écrire les grosses idées ici et coller les graphes et tout,
