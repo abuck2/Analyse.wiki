@@ -8,6 +8,6 @@ On pourrait meme serieusement remplacer l echantillonage par un clustering avec 
 * Pour l'échantillonage, je vais checker ce qu'on peut faire! 
 
 *    Sinon pour l'écriture du projet je pense qu'on peut écrire les grosses idées ici et coller les graphes et tout,  
- mais au final le document latex c'est du code aussi donc on pourra le push dans la partie code(et ça permettra de 
-faire du version control pour pas se planter). Wiki = brouillon? 😆 
+  mais au final le document latex c'est du code aussi donc on pourra le push dans la partie code(et ça permettra de 
+  faire du version control pour pas se planter). Wiki = brouillon? 😆 
 ----
