@@ -7,8 +7,9 @@ On pourrait meme serieusement remplacer l echantillonage par un clustering avec 
 * Normalement le clustering se fait via la matrice de l'ACP (enfin en tous cas c'est une des méthodes, et on l'a vue en tp 😆 )
 * Pour l'échantillonage, je vais checker ce qu'on peut faire! 
 
-*    Sinon pour l'écriture du projet je pense qu'on peut écrire les grosses idées ici et coller les graphes et tout,  
+* Sinon pour l'écriture du projet je pense qu'on peut écrire les grosses idées ici et coller les graphes et tout,  
   mais au final le document latex c'est du code aussi donc on pourra le push dans la partie code(et ça permettra de 
   faire du version control pour pas se planter). 
-    Wiki = brouillon? 😆 
+    Wiki = brouillon? 😆
+
 ----
