@@ -29,3 +29,7 @@ Moyenne corrélation de residual sugar , faible représentation
 Axe 4 :  
 Chlorides et sulphates : cor moyenne positive et moyennement représenté  
 Residual sugar : correlation negative moyenne et faiblement représenté  
+  
+  
+=> problèmes : Les relations sont essentiellements non linéaires, et beaucoup de variables sont non normales.
+C'est donc une violation des hypothèses de la pca. Il faudrait extraire les variables non linéaires, et uniquement faire une acp sur les variables linéaires.
