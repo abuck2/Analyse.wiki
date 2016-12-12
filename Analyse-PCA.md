@@ -1,9 +1,9 @@
 En réalisant une première analyse en composantes principales sur toutes les variables:
 
 1. Quels sont les axes factoriels a retenir
-- Selon la règle de la valeur propre >1 : 1 à 4
-- Selon la règle variance/composantes < variance de l'axe : axes 1 à 4
-- <plot des eigenvalue à faire>
+Selon la règle de la valeur propre >1 : 1 à 4
+Selon la règle variance/composantes < variance de l'axe : axes 1 à 4
+<plot des eigenvalue à faire>
 
 2. Interprétation des coordonnées/corrélations avec les axes
 Axe 1:
