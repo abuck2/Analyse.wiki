@@ -17,4 +17,6 @@ Alexis : Inutile, l'echantillonage est nickel si on ne fait pas de clustering a 
   faire du version control pour pas se planter).  
   Wiki = brouillon? 😆
 Alexis : Bonne idée!
-----
+----  
+  
+* Prédire la qualité du vin, avec une analyse discriminante?
